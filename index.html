@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Un Marco para la Excelencia en la Arquitectura Cloud</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-[#4059AD] text-white p-8 text-center">
+        <h1 class="text-3xl md:text-5xl font-bold mb-2">Un Marco para la Excelencia en la Arquitectura Cloud</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto">Visualizando los principios, patrones y prácticas para construir sistemas de alto rendimiento, rentables y sostenibles.</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+        
+        <section id="pillars" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-2 text-[#772D8B]">Los 6 Pilares Fundamentales</h2>
+                <p class="text-center max-w-2xl mx-auto mb-6">Una arquitectura robusta se equilibra sobre seis pilares clave. El éxito reside en encontrar el balance adecuado entre ellos, no en maximizar uno a expensas de los otros.</p>
+                <div class="chart-container">
+                    <canvas id="pillarsChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <section id="operational-excellence">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full flex flex-col">
+                    <h2 class="text-2xl font-bold text-center mb-2 text-[#4059AD]">Excelencia Operacional: La Cultura de la Automatización</h2>
+                    <p class="text-center mb-6 flex-grow">Este pilar se enfoca en gestionar y supervisar los sistemas para mantener su fiabilidad. Se basa en la automatización, la estandarización y la mejora continua de los procesos.</p>
+                    <div class="flex flex-col items-center justify-center p-4">
+                        <div class="bg-gray-200 p-3 rounded text-center font-semibold">Código</div>
+                        <div class="font-bold text-gray-500 text-2xl">↓</div>
+                        <div class="bg-green-200 p-3 rounded text-center font-semibold">Despliegue Automático</div>
+                        <div class="font-bold text-gray-500 text-2xl">↓</div>
+                        <div class="bg-blue-200 p-3 rounded text-center font-semibold">Monitoreo y Alertas</div>
+                        <div class="font-bold text-gray-500 text-2xl">↓</div>
+                        <div class="bg-yellow-200 p-3 rounded text-center font-semibold">Respuesta a Incidentes</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="security">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full flex flex-col">
+                    <h2 class="text-2xl font-bold text-center mb-2 text-[#D95D39]">Seguridad: Un Enfoque Proactivo</h2>
+                    <p class="text-center mb-6 flex-grow">La seguridad en la nube es una responsabilidad compartida. Este pilar protege los datos, las identidades y los sistemas. Se centra en la autenticación, la autorización y la encriptación.</p>
+                    <div class="flex flex-col items-center justify-center p-4">
+                        <div class="flex items-center space-x-2">
+                           <span class="text-3xl">🔐</span>
+                           <div class="font-semibold">Cifrado de Datos</div>
+                        </div>
+                        <div class="flex items-center space-x-2 mt-4">
+                            <span class="text-3xl">🔑</span>
+                            <div class="font-semibold">Gestión de Acceso (IAM)</div>
+                        </div>
+                        <div class="flex items-center space-x-2 mt-4">
+                            <span class="text-3xl">🛡️</span>
+                            <div class="font-semibold">Protección en la Red</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="reliability">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full flex flex-col">
+                    <h2 class="text-2xl font-bold text-center mb-2 text-[#00A6A6]">Fiabilidad: Diseñar para Fallar</h2>
+                    <p class="text-center mb-6 flex-grow">Los sistemas fiables se recuperan de los fallos de manera automática. Esto se logra mediante la redundancia, la distribución de la carga de trabajo y los planes de recuperación ante desastres.</p>
+                    <div class="flex flex-col items-center justify-center p-4">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-3xl">➡️</span>
+                            <div class="font-semibold">Redundancia de Componentes</div>
+                        </div>
+                        <div class="flex items-center space-x-2 mt-4">
+                            <span class="text-3xl">🔄</span>
+                            <div class="font-semibold">Recuperación de Desastres</div>
+                        </div>
+                        <div class="flex items-center space-x-2 mt-4">
+                            <span class="text-3xl">⚖️</span>
+                            <div class="font-semibold">Balanceo de Carga</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tradeoffs">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full flex flex-col">
+                    <h2 class="text-2xl font-bold text-center mb-2 text-[#D95D39]">El Acto de Equilibrio: Rendimiento vs. Coste</h2>
+                    <p class="text-center mb-6 flex-grow">Optimizar el rendimiento a menudo implica un mayor coste, mientras que reducir costes puede impactar el rendimiento. Una arquitectura bien diseñada encuentra la "zona optimizada" que alinea los requisitos técnicos con los objetivos de negocio.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="tradeoffsChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="performance">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full flex flex-col">
+                    <h2 class="text-2xl font-bold text-center mb-2 text-[#00A6A6]">Profundizando en el Rendimiento: Más Allá del Promedio</h2>
+                    <p class="text-center mb-6 flex-grow">La latencia promedio (P50) puede ser engañosa. La latencia del percentil 99 (P99) revela la experiencia de tus usuarios en los peores escenarios y es una métrica crucial para la fiabilidad del sistema.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="latencyChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cost">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full flex flex-col">
+                    <h2 class="text-2xl font-bold text-center mb-2 text-[#F28F3B]">Optimizando Costes: Estrategias Inteligentes</h2>
+                    <p class="text-center mb-6 flex-grow">El uso de modelos de precios flexibles es clave para la eficiencia. Comprometerse con instancias reservadas o usar capacidad spot para cargas de trabajo tolerantes a fallos puede generar ahorros de hasta un 90%.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="costChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="patterns">
+                <div class="bg-white rounded-lg shadow-lg p-6 h-full">
+                    <h2 class="text-2xl font-bold text-center mb-6 text-[#772D8B]">Patrones de Diseño para la Resiliencia</h2>
+                    <p class="text-center mb-8">Los patrones arquitectónicos resuelven problemas comunes. La comunicación asincrónica, por ejemplo, desacopla los servicios para mejorar la fiabilidad y la escalabilidad.</p>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="font-bold text-lg text-center mb-2">Comunicación Sincrónica (Acoplada)</h3>
+                            <div class="flex items-center justify-center space-x-2 p-4 border-2 border-dashed border-red-400 rounded-lg">
+                                <div class="bg-red-200 p-3 rounded text-center">Servicio A</div>
+                                <div class="font-bold text-red-500 text-2xl">↔</div>
+                                <div class="bg-red-200 p-3 rounded text-center">Servicio B</div>
+                            </div>
+                            <p class="text-sm text-center mt-2">Una falla en el Servicio B impacta directamente al Servicio A.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-center mb-2">Comunicación Asincrónica (Desacoplada)</h3>
+                            <div class="flex items-center justify-center space-x-2 p-4 border-2 border-dashed border-green-400 rounded-lg">
+                                <div class="bg-green-200 p-3 rounded text-center">Servicio A</div>
+                                <div class="font-bold text-green-500 text-2xl">→</div>
+                                <div class="bg-gray-200 p-3 rounded text-center">Cola</div>
+                                <div class="font-bold text-green-500 text-2xl">→</div>
+                                <div class="bg-green-200 p-3 rounded text-center">Servicio B</div>
+                            </div>
+                            <p class="text-sm text-center mt-2">El Servicio A funciona aunque el Servicio B falle temporalmente.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <section id="sustainability" class="mt-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-[#4059AD]">Eficiencia es Sostenibilidad</h2>
+                <div class="text-6xl mb-4">🍃</div>
+                <p class="text-lg max-w-3xl mx-auto">Cada recurso que optimizas no solo reduce costes, sino que también disminuye el consumo de energía. Una arquitectura bien diseñada es, por definición, más sostenible y responsable con el medio ambiente.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-6 bg-gray-800 text-white mt-8">
+        <p>&copy; 2025 Infografía de Arquitectura Cloud. Generado para la excelencia operativa.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            const energeticPlayfulPalette = {
+                blue: '#4059AD',
+                purple: '#772D8B',
+                orange: '#F28F3B',
+                red: '#D95D39',
+                teal: '#00A6A6',
+                lightGray: '#E5E7EB',
+                darkGray: '#374151'
+            };
+
+            function wrapLabel(str, maxWidth) {
+                if (str.length <= maxWidth) {
+                    return str;
+                }
+                const words = str.split(' ');
+                let lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + word).length > maxWidth) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                });
+                lines.push(currentLine.trim());
+                return lines;
+            }
+            
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+
+            const defaultChartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            font: {
+                                size: 14,
+                                family: 'Inter'
+                            }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                           font: { family: 'Inter' }
+                        }
+                    },
+                    x: {
+                       ticks: {
+                           font: { family: 'Inter' }
+                       }
+                    }
+                }
+            };
+
+            function createPillarsChart() {
+                const ctx = document.getElementById('pillarsChart').getContext('2d');
+                const rawLabels = [
+                    'Excelencia Operacional', 'Seguridad', 'Fiabilidad', 
+                    'Eficiencia de Rendimiento', 'Optimización de Costes', 'Sostenibilidad'
+                ];
+                const labels = rawLabels.map(label => wrapLabel(label, 16));
+
+                new Chart(ctx, {
+                    type: 'radar',
+                    data: {
+                        labels: labels,
+                        datasets: [{
+                            label: 'Nivel de Madurez Arquitectónica',
+                            data: [85, 90, 80, 95, 75, 85],
+                            backgroundColor: 'rgba(0, 166, 166, 0.2)',
+                            borderColor: energeticPlayfulPalette.teal,
+                            pointBackgroundColor: energeticPlayfulPalette.teal,
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: energeticPlayfulPalette.teal
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            tooltip: {
+                                callbacks: {
+                                    title: tooltipTitleCallback
+                                }
+                            },
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            r: {
+                                angleLines: {
+                                    color: energeticPlayfulPalette.lightGray
+                                },
+                                grid: {
+                                    color: energeticPlayfulPalette.lightGray
+                                },
+                                pointLabels: {
+                                    font: {
+                                        size: 14,
+                                        family: 'Inter'
+                                    },
+                                    color: energeticPlayfulPalette.darkGray
+                                },
+                                ticks: {
+                                    backdropColor: 'rgba(255, 255, 255, 0.75)',
+                                    color: energeticPlayfulPalette.darkGray
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            function createTradeoffsChart() {
+                const ctx = document.getElementById('tradeoffsChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'scatter',
+                    data: {
+                        datasets: [{
+                            label: 'Alto Rendimiento, Alto Coste',
+                            data: [{x: 9, y: 9}, {x: 8.5, y: 9.5}, {x: 9.5, y: 8}],
+                            backgroundColor: energeticPlayfulPalette.red
+                        }, {
+                            label: 'Bajo Coste, Bajo Rendimiento',
+                            data: [{x: 2, y: 3}, {x: 3, y: 2.5}, {x: 2.5, y: 2}],
+                            backgroundColor: energeticPlayfulPalette.blue
+                        }, {
+                            label: 'Zona Optimizada',
+                            data: [{x: 7, y: 5}, {x: 6, y: 6.5}, {x: 7.5, y: 6}],
+                            backgroundColor: energeticPlayfulPalette.teal
+                        }]
+                    },
+                    options: {
+                        ...defaultChartOptions,
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                title: { display: true, text: 'Coste' }
+                            },
+                            x: {
+                                beginAtZero: true,
+                                title: { display: true, text: 'Rendimiento' }
+                            }
+                        }
+                    }
+                });
+            }
+
+            function createLatencyChart() {
+                const ctx = document.getElementById('latencyChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Login API', 'Product API', 'Payment API'],
+                        datasets: [{
+                            label: 'Latencia P50 (ms)',
+                            data: [120, 150, 250],
+                            backgroundColor: energeticPlayfulPalette.blue,
+                        }, {
+                            label: 'Latencia P99 (ms)',
+                            data: [350, 400, 1200],
+                            backgroundColor: energeticPlayfulPalette.red,
+                        }]
+                    },
+                    options: {
+                        ...defaultChartOptions,
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                title: { display: true, text: 'Milisegundos (ms)' }
+                            }
+                        }
+                    }
+                });
+            }
+
+            function createCostChart() {
+                const ctx = document.getElementById('costChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Coste On-Demand', 'Ahorro con Instancias Reservadas/Spot'],
+                        datasets: [{
+                            data: [28, 72],
+                            backgroundColor: [
+                                energeticPlayfulPalette.orange,
+                                energeticPlayfulPalette.teal
+                            ],
+                            hoverOffset: 4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    title: tooltipTitleCallback
+                                }
+                            },
+                            title: {
+                                display: true,
+                                text: 'Distribución de Ahorro Potencial (Hasta 72%)',
+                                font: { size: 16 }
+                            }
+                        }
+                    }
+                });
+            }
+
+            createPillarsChart();
+            createTradeoffsChart();
+            createLatencyChart();
+            createCostChart();
+        });
+    </script>
+</body>
+</html>
